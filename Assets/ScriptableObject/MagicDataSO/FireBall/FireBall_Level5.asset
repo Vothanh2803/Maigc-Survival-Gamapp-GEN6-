@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff73ab01d177de7468a7f8f54b3e810f, type: 3}
+  m_Name: FireBall_Level5
+  m_EditorClassIdentifier: 
+  upgradeTitle: Fireball Level 5
+  upgradeDescription: Number +1
+  damage: 2.25
+  critDamage: 1.8
+  critRate: 0.1
+  cooldown: 1.5
+  duration: 1.2
+  projectileCount: 3
+  size: {x: 0.6, y: 0.6}
+  bulletPrefab: {fileID: 8549937239423511960, guid: 85b39f2ccb8b222478ab694d5ff9d6a8, type: 3}
+  hitPrefab: {fileID: 0}
+  damageTextPrefab: {fileID: 8289880215763058896, guid: 696a1e66504b0d84d8c83c86e39f4b83, type: 3}
+  damageTextColor: {r: 0.990566, g: 0.22132327, b: 0, a: 1}
+  criticalTextColor: {r: 0.8490566, g: 0.023307437, b: 0, a: 1}
+  fireSound: {fileID: 11400000, guid: 5cc2ec70ff54c894680aa65794d65047, type: 2}
+  flySpeed: 4
+  scale: {x: 2.2, y: 2.2}
+  explosionDamage: 1.5
+  explosionPrefab: {fileID: 709838396593872899, guid: 9920f39b9af45d847930f06f9af69b46, type: 3}
+  explosionAudio: {fileID: 11400000, guid: aaca272afe1ec5745b9f5b2438e07472, type: 2}

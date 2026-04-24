@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cbec7e4d2c50eb4f9874ababa77a2e3, type: 3}
+  m_Name: Satellite_Level3
+  m_EditorClassIdentifier: 
+  upgradeTitle: Satellite Level 3
+  upgradeDescription: 'Damage +20%
+
+    Number +1'
+  damage: 1.4
+  critDamage: 1.5
+  critRate: 0.2
+  cooldown: 4
+  duration: 5
+  projectileCount: 3
+  size: {x: 1, y: 1}
+  bulletPrefab: {fileID: 5551450444613781482, guid: f3f9c34ee837aa04eb981f98f14c4249, type: 3}
+  hitPrefab: {fileID: 1295180323026269238, guid: ff036336055fb2341b44161a79bd0bd3, type: 3}
+  damageTextPrefab: {fileID: 8289880215763058896, guid: 696a1e66504b0d84d8c83c86e39f4b83, type: 3}
+  damageTextColor: {r: 0.5764706, g: 0.5764706, b: 0.5764706, a: 1}
+  criticalTextColor: {r: 1, g: 1, b: 1, a: 1}
+  fireSound: {fileID: 11400000, guid: c99ce267a576e114094118dda44a97cf, type: 2}
+  orbitRadius: 2
+  rotationSpeed: 120
+  damageInterval: 0.25

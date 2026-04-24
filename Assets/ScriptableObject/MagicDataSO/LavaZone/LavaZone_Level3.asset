@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0fefc53fd8555104aaaec488029e56e7, type: 3}
+  m_Name: LavaZone_Level3
+  m_EditorClassIdentifier: 
+  upgradeTitle: Lava Zone Level 3
+  upgradeDescription: Damage +50%
+  damage: 2.3
+  critDamage: 1.5
+  critRate: 0.12
+  cooldown: 7
+  duration: 5.5
+  projectileCount: 2
+  size: {x: 1, y: 1}
+  bulletPrefab: {fileID: 7021109865873830173, guid: 0bf0012162661714785ceedad9e94441, type: 3}
+  hitPrefab: {fileID: 8365684162569322058, guid: 3d5e930ccaa2f9b4c9c0a66fbf771180, type: 3}
+  damageTextPrefab: {fileID: 8289880215763058896, guid: 696a1e66504b0d84d8c83c86e39f4b83, type: 3}
+  damageTextColor: {r: 0.99215686, g: 0.21960784, b: 0, a: 1}
+  criticalTextColor: {r: 0.8509804, g: 0.023529412, b: 0, a: 1}
+  fireSound: {fileID: 11400000, guid: dc3cbc49640767240a8396fbf2d4d964, type: 2}
+  damageInterval: 0.5
